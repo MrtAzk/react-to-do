@@ -1,16 +1,25 @@
-# React + Vite
+# React To-Do List Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, temel görev yönetimi işlevlerine sahip, **React** ve **Tailwind CSS** kullanılarak geliştirilmiş bir Yapılacaklar Listesi uygulamasıdır.
 
-Currently, two official plugins are available:
+## 🚀 Canlı Bağlantı
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Uygulamanın çalışan versiyonu:
 
-## React Compiler
+[**Canlı Uygulama**](https://68f017745ccdd4e6482d33c3--peppy-buttercream-14b5cc.netlify.app/)
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Temel Özellikler
 
-## Expanding the ESLint configuration
+* **Görev Ekleme:** Yeni görevleri listeye kaydetme.
+* **Görev Silme:** Görevleri listeden kaldırma.
+* **Görev Düzenleme:** Görev üzerine **çift tıklayarak** düzenleme ve kaydetme.
+* **Tamamlandı İşaretleme:** Görevleri tamamlandı olarak işaretleme (üstünü çizme).
+* **Teknoloji:** React (useState Hooks) ve Tailwind CSS.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Kurulum
+
+Projeyi yerel olarak çalıştırmak için:
+
+1.  Klonlayın.
+2.  Bağımlılıkları yükleyin: `npm install` (veya `yarn install`).
+3.  Uygulamayı başlatın: `npm run dev` (veya `yarn dev`).
